@@ -1,0 +1,358 @@
+/* VARIÁVEIS DE CORES E ESTILOS GERAIS      */
+:root {
+    --ups-brown: #351C15;
+    --ups-dark-brown: #5D3825;
+    --ups-gold: #FFB500;
+    --ups-light-gold: #FFD166;
+    --ups-beige: #F5E6D3;
+    --ups-dark-gold: #CC9200;
+}
+
+/* Reset e estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilo para o header (Comum) */
+header {
+    background: linear-gradient(135deg, var(--ups-brown) 0%, var(--ups-dark-brown) 100%);
+    color: white;
+    padding: 40px 0;
+    border-bottom: 5px solid var(--ups-gold);
+}
+
+header h1 {
+    color: var(--ups-gold);
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+
+header p {
+    color: var(--ups-beige);
+    font-size: 1.3em;
+}
+
+/* Estilo para a navegação (Comum) */
+nav {
+    background-color: var(--ups-dark-brown);
+    border-bottom: 3px solid var(--ups-gold);
+    padding: 0;
+}
+
+nav .container {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: var(--ups-beige);
+    text-decoration: none;
+    padding: 20px 30px;
+    display: block;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 1.1em;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover, nav a.active {
+    color: var(--ups-gold);
+    background-color: rgba(255, 181, 0, 0.1);
+    border-bottom: 3px solid var(--ups-gold);
+}
+
+/* Estilo para o main (Comum) */
+main {
+    padding: 60px 0;
+    background-color: var(--ups-beige);
+    min-height: calc(100vh - 280px);
+}
+
+section h2 {
+    color: var(--ups-brown);
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    border-bottom: 4px solid var(--ups-gold);
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+/* ================================================= */
+/* ESTILOS ESPECÍFICOS DA PÁGINA        */
+/* ================================================= */
+
+/* Estilo para os itens de experiencia.html */
+.experience-item {
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--ups-gold);
+    transition: transform 0.3s ease;
+    animation: fadeIn 0.6s ease-out; /* Animação */
+}
+
+.experience-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.experience-item h3 {
+    color: var(--ups-brown);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+/* Reutilizar .institution */
+.institution {
+    color: var(--ups-dark-brown);
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+/* Ícones de Instituição */
+.institution:before {
+    content: "🏢"; /* Ícone de Empresa/Escola */
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+.institution.university:before {
+    content: "🏛️"; /* Ícone de Universidade/Académico */
+}
+
+.date {
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-size: 1em;
+}
+
+.experience-item > p {
+    color: var(--ups-dark-brown);
+    line-height: 1.7;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+/* Estilo para as listas */
+.experience-item ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.experience-item li {
+    padding: 12px 15px 12px 45px;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 5px;
+    border-left: 3px solid var(--ups-gold);
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+.experience-item li:before {
+    content: "✓";
+    color: var(--ups-gold);
+    font-weight: bold;
+    font-size: 1.3em;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.experience-item li:hover {
+    background-color: var(--ups-light-gold);
+    transform: translateX(5px);
+}
+
+/* Animações Sequenciais */
+.experience-item:nth-child(2) { animation-delay: 0.1s; }
+.experience-item:nth-child(3) { animation-delay: 0.2s; }
+
+/* ================================================= */
+/* BOTÕES FIXOS E FOOTER (Comuns)                    */
+/* ================================================= */
+
+/* Botão fixo para Início (.floating-home-btn) */
+.floating-home-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+}
+
+.floating-home-btn a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    border: 2px solid var(--ups-brown);
+}
+
+.floating-home-btn a:hover {
+    background-color: var(--ups-brown);
+    color: var(--ups-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.floating-home-btn a:before {
+    content: "🏠";
+    font-size: 1.2em;
+}
+
+/* Estilo para o footer (Comum) */
+footer {
+    background-color: var(--ups-brown);
+    color: var(--ups-beige);
+    padding: 40px 0;
+    border-top: 5px solid var(--ups-gold);
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.1em;
+}
+
+/* Animações (Comuns) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================================= */
+/* RESPONSIVIDADE (Comum e Específica)               */
+/* ================================================= */
+
+@media (max-width: 768px) {
+    /* Comum/Experiência */
+    .experience-item {
+        padding: 25px;
+    }
+    
+    section h2 {
+        font-size: 2em;
+    }
+    
+    .experience-item h3 {
+        font-size: 1.5em;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav a {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 181, 0, 0.2);
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    header p {
+        font-size: 1.1em;
+    }
+    
+    .experience-item li {
+        padding: 10px 15px 10px 40px;
+    }
+    
+    .floating-home-btn {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .floating-home-btn a {
+        padding: 10px 16px;
+        font-size: 0.9em;
+    }
+}
+
+@media (max-width: 480px) {
+    /* Comum/Experiência */
+    .container {
+        padding: 0 15px;
+    }
+    
+    .experience-item {
+        padding: 20px;
+    }
+    
+    section h2 {
+        font-size: 1.8em;
+    }
+    
+    .experience-item h3 {
+        font-size: 1.3em;
+    }
+    
+    .experience-item li {
+        padding: 8px 12px 8px 35px;
+        font-size: 0.95em;
+    }
+    
+    .experience-item li:before {
+        left: 12px;
+        font-size: 1.1em;
+    }
+    
+    .floating-home-btn {
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .floating-home-btn a {
+        padding: 8px 14px;
+        font-size: 0.85em;
+    }
+}

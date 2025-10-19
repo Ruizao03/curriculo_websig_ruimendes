@@ -1,0 +1,422 @@
+:root {
+    --ups-brown: #351C15;
+    --ups-dark-brown: #5D3825;
+    --ups-gold: #FFB500;
+    --ups-light-gold: #FFD166;
+    --ups-beige: #F5E6D3;
+    --ups-dark-gold: #CC9200;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: linear-gradient(135deg, var(--ups-brown) 0%, var(--ups-dark-brown) 100%);
+    color: white;
+    padding: 40px 0;
+    border-bottom: 5px solid var(--ups-gold);
+}
+
+header h1 {
+    color: var(--ups-gold);
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+
+header p {
+    color: var(--ups-beige);
+    font-size: 1.3em;
+}
+
+nav {
+    background-color: var(--ups-dark-brown);
+    border-bottom: 3px solid var(--ups-gold);
+    padding: 0;
+}
+
+nav .container {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: var(--ups-beige);
+    text-decoration: none;
+    padding: 20px 30px;
+    display: block;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 1.1em;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--ups-gold);
+    background-color: rgba(255, 181, 0, 0.1);
+    border-bottom: 3px solid var(--ups-gold);
+}
+
+main {
+    padding: 60px 0;
+    background-color: var(--ups-beige);
+    min-height: calc(100vh - 280px);
+}
+
+section h2 {
+    color: var(--ups-brown);
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    border-bottom: 4px solid var(--ups-gold);
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+.text-with-photo {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-top: 20px;
+    align-items: flex-start;
+}
+
+.intro-text,
+.photo-sidebar {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-content,
+.competences-section,
+.storymap-card,
+.locations-card {
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--ups-gold);
+    margin-bottom: 30px;
+    transition: transform 0.3s ease;
+}
+
+.text-content:hover,
+.competences-section:hover,
+.storymap-card:hover,
+.locations-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.text-content p {
+    color: var(--ups-dark-brown);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+    text-align: justify;
+}
+
+.about-image {
+    margin-bottom: 30px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.about-image:hover {
+    transform: scale(1.02);
+}
+
+.about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    object-fit: cover;
+    border: 3px solid var(--ups-gold);
+}
+
+.competences-section h3,
+.locations-card h3 {
+    color: var(--ups-brown);
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--ups-gold);
+    font-size: 1.4em;
+}
+
+.competences-section ul {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.competences-section li {
+    padding: 10px 15px 10px 40px;
+    margin-bottom: 8px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border-left: 3px solid var(--ups-gold);
+    transition: all 0.2s ease;
+    position: relative;
+    color: var(--ups-dark-brown);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.competences-section li:hover {
+    background-color: var(--ups-light-gold);
+    color: var(--ups-brown);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 3px solid var(--ups-dark-gold);
+}
+
+.competences-section li:before {
+    content: "✓";
+    color: var(--ups-gold);
+    font-weight: bold;
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    transition: color 0.2s ease;
+}
+
+.competences-section li:hover:before {
+    color: var(--ups-dark-brown);
+}
+
+.storymap-card {
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.storymap-card h3 {
+    color: var(--ups-brown);
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--ups-light-gold);
+}
+
+.storymap-card p {
+    margin-bottom: 15px;
+    color: var(--ups-dark-brown);
+    line-height: 1.6;
+    font-size: 1.1em;
+}
+
+.storymap-container {
+    width: 100%;
+    height: 400px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border: 2px solid var(--ups-light-gold);
+    margin-bottom: 15px;
+}
+
+.storymap-container iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.storymap-link {
+    text-align: center;
+}
+
+.storymap-link a {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--ups-gold);
+    font-size: 0.9em;
+}
+
+.storymap-link a:hover {
+    background-color: transparent;
+    color: var(--ups-gold);
+    transform: translateY(-2px);
+}
+
+.locations-card {
+    padding: 30px;
+}
+
+.locations-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.locations-list li {
+    padding: 12px 15px 12px 45px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    border-left: 3px solid var(--ups-gold);
+    transition: all 0.2s ease;
+    position: relative;
+    color: var(--ups-dark-brown);
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    font-size: 1.1em;
+}
+
+.locations-list li:hover {
+    background-color: var(--ups-light-gold);
+    color: var(--ups-brown);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-left: 3px solid var(--ups-dark-gold);
+}
+
+.locations-list li:before {
+    content: "📍";
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 1.1em;
+}
+
+.floating-formation-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+}
+
+.floating-formation-btn a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    border: 2px solid var(--ups-brown);
+}
+
+.floating-formation-btn a:hover {
+    background-color: var(--ups-brown);
+    color: var(--ups-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+.floating-formation-btn a:before {
+    content: "🎓";
+    font-size: 1.2em;
+}
+
+footer {
+    background-color: var(--ups-brown);
+    color: var(--ups-beige);
+    padding: 40px 0;
+    border-top: 5px solid var(--ups-gold);
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.1em;
+}
+
+@media (max-width: 768px) {
+    .text-with-photo {
+        flex-direction: column;
+    }
+    
+    .storymap-container {
+        height: 350px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav a {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 181, 0, 0.2);
+    }
+    
+    .floating-formation-btn {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .text-content,
+    .competences-section,
+    .storymap-card,
+    .locations-card {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .storymap-container {
+        height: 250px;
+    }
+    
+    .text-content,
+    .competences-section,
+    .storymap-card,
+    .locations-card {
+        padding: 20px;
+    }
+    
+    section h2 {
+        font-size: 2em;
+    }
+    
+    .floating-formation-btn a {
+        padding: 10px 16px;
+        font-size: 0.9em;
+    }
+    
+    .locations-list li {
+        padding: 10px 12px 10px 40px;
+        font-size: 1em;
+    }
+}

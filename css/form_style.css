@@ -1,0 +1,439 @@
+/* Cores UPS - castanho e dourado */
+:root {
+    --ups-brown: #351C15;
+    --ups-dark-brown: #5D3825;
+    --ups-gold: #FFB500;
+    --ups-light-gold: #FFD166;
+    --ups-beige: #F5E6D3;
+    --ups-dark-gold: #CC9200;
+}
+
+/* Reset e estilos base */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #fafafa;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Estilo para o header */
+header {
+    background: linear-gradient(135deg, var(--ups-brown) 0%, var(--ups-dark-brown) 100%);
+    color: white;
+    padding: 40px 0;
+    border-bottom: 5px solid var(--ups-gold);
+}
+
+header h1 {
+    color: var(--ups-gold);
+    margin-bottom: 15px;
+    font-size: 2.5em;
+}
+
+header p {
+    color: var(--ups-beige);
+    font-size: 1.3em;
+}
+
+/* Estilo para a navegação */
+nav {
+    background-color: var(--ups-dark-brown);
+    border-bottom: 3px solid var(--ups-gold);
+    padding: 0;
+}
+
+nav .container {
+    display: flex;
+    justify-content: center;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0;
+}
+
+nav a {
+    color: var(--ups-beige);
+    text-decoration: none;
+    padding: 20px 30px;
+    display: block;
+    transition: all 0.3s ease;
+    font-weight: 500;
+    font-size: 1.1em;
+    border-bottom: 3px solid transparent;
+}
+
+nav a:hover, nav a.active {
+    color: var(--ups-gold);
+    background-color: rgba(255, 181, 0, 0.1);
+    border-bottom: 3px solid var(--ups-gold);
+}
+
+/* Estilo para o main */
+main {
+    padding: 60px 0;
+    background-color: var(--ups-beige);
+    min-height: calc(100vh - 280px);
+}
+
+section h2 {
+    color: var(--ups-brown);
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    border-bottom: 4px solid var(--ups-gold);
+    padding-bottom: 15px;
+    text-align: center;
+}
+
+/* Estilo para os itens de educação */
+.education-item {
+    background: white;
+    border-radius: 10px;
+    padding: 40px;
+    margin-bottom: 40px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    border-left: 5px solid var(--ups-gold);
+    transition: transform 0.3s ease;
+}
+
+.education-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.education-item h3 {
+    color: var(--ups-brown);
+    font-size: 1.8em;
+    margin-bottom: 15px;
+}
+
+.institution {
+    color: var(--ups-dark-brown);
+    font-size: 1.3em;
+    font-weight: 600;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.institution:before {
+    content: "🏛️";
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+.date {
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    padding: 8px 15px;
+    border-radius: 20px;
+    display: inline-block;
+    font-weight: 600;
+    margin-bottom: 20px;
+    font-size: 1em;
+}
+
+.education-item > p {
+    color: var(--ups-dark-brown);
+    line-height: 1.7;
+    margin-bottom: 25px;
+    font-size: 1.1em;
+}
+
+/* Estilo para as seções curriculares */
+.curriculum-section {
+    margin-top: 30px;
+    padding-top: 30px;
+    border-top: 2px solid var(--ups-light-gold);
+}
+
+.curriculum-section h4 {
+    color: var(--ups-brown);
+    font-size: 1.5em;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* Container para semestres lado a lado */
+.semester-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.semester {
+    background-color: #f8f9fa;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--ups-light-gold);
+}
+
+/* AJUSTE APLICADO AQUI */
+.semester h5 {
+    color: var(--ups-dark-brown);
+    font-size: 1.2em;
+    margin-bottom: 15px;
+    margin-top: 5px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--ups-gold);
+    display: inline-block;
+}
+
+.uc-list {
+    list-style: none;
+    padding: 0;
+}
+
+.uc-list li {
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    background-color: white;
+    border-radius: 5px;
+    border-left: 3px solid var(--ups-gold);
+    transition: all 0.2s ease;
+    position: relative;
+}
+
+/* REMOVER QUALQUER pseudo-elemento que possa estar a criar o ponto */
+.uc-list li::before,
+.uc-list li::after {
+    content: none !important;
+    display: none !important;
+}
+
+.uc-list li:hover {
+    background-color: var(--ups-light-gold);
+    transform: translateX(5px);
+}
+
+/* Estilo para certificados */
+.education-item:last-child {
+    background: linear-gradient(135deg, white 0%, #f8f9fa 100%);
+    border: 2px solid var(--ups-gold);
+    border-left: 5px solid var(--ups-gold); /* Manter a borda esquerda */
+}
+
+.education-item:last-child h3 {
+    color: var(--ups-dark-brown);
+}
+
+.education-item:last-child .institution:before {
+    content: "🎓";
+}
+
+/* Botão fixo para experiência */
+.floating-experience-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+}
+
+.floating-experience-btn a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    border: 2px solid var(--ups-brown);
+}
+
+.floating-experience-btn a:hover {
+    background-color: var(--ups-brown);
+    color: var(--ups-gold);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* emoji antes do texto. */
+.floating-experience-btn a:before {
+    content: "💼";
+    font-size: 1.2em;
+    /* Remover margin-right se não quiser espaço extra */
+}
+
+/* Botão fixo para voltar ao topo */
+.floating-top-btn {
+    position: fixed;
+    bottom: 25px;
+    left: 25px; 
+    z-index: 1000;
+}
+
+.floating-top-btn a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 20px;
+    background-color: var(--ups-brown);
+    color: var(--ups-gold);
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 1em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    border: 2px solid var(--ups-gold);
+}
+
+.floating-top-btn a:hover {
+    background-color: var(--ups-gold);
+    color: var(--ups-brown);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* Estilo para o footer */
+footer {
+    background-color: var(--ups-brown);
+    color: var(--ups-beige);
+    padding: 40px 0;
+    border-top: 5px solid var(--ups-gold);
+    text-align: center;
+}
+
+footer p {
+    font-size: 1.1em;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .education-item {
+        padding: 25px;
+    }
+    
+    section h2 {
+        font-size: 2em;
+    }
+    
+    .education-item h3 {
+        font-size: 1.5em;
+    }
+    
+    /* Responsividade para semestres lado a lado */
+    .semester-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    nav ul {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    nav a {
+        padding: 15px 20px;
+        border-bottom: 1px solid rgba(255, 181, 0, 0.2);
+    }
+    
+    header h1 {
+        font-size: 2em;
+    }
+    
+    header p {
+        font-size: 1.1em;
+    }
+    
+    .semester {
+        padding: 20px;
+    }
+    
+    .floating-experience-btn {
+        bottom: 20px;
+        right: 20px;
+    }
+    
+    .floating-experience-btn a {
+        padding: 10px 16px;
+        font-size: 0.9em;
+    }
+    
+    .floating-top-btn {
+        bottom: 20px;
+        left: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .education-item {
+        padding: 20px;
+    }
+    
+    section h2 {
+        font-size: 1.8em;
+    }
+    
+    .education-item h3 {
+        font-size: 1.3em;
+    }
+    
+    .uc-list li {
+        padding: 10px;
+        font-size: 0.95em;
+    }
+    
+    .floating-experience-btn {
+        bottom: 15px;
+        right: 15px;
+    }
+    
+    .floating-experience-btn a {
+        padding: 8px 14px;
+        font-size: 0.85em;
+    }
+
+    .floating-top-btn {
+        bottom: 15px;
+        left: 15px;
+    }
+}
+
+/* Animações suaves */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.education-item {
+    animation: fadeIn 0.6s ease-out;
+}
+
+.education-item:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.education-item:nth-child(3) {
+    animation-delay: 0.2s;
+}
